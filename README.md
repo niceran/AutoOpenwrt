@@ -2,5 +2,5 @@
 
 欢迎git
 
-![image](https://github.com/user-attachments/assets/1aa25ed1-4256-45e5-864e-3c50374ab537)
+![image](https://github.com/niceran/AutoOpenwrt/blob/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-12-03%20231748.png)
 
