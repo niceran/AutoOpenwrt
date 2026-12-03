@@ -1,0 +1,11 @@
+# ZWRT (ImmortalWrt 25.12.1) 官方源 + Vantage 主题源
+# 用法：覆盖到云编译 fork 仓库根目录的 feeds.conf.default
+# 工作流会自动 mv 到 openwrt/feeds.conf.default（见 zx279133.yml 第 65 行）
+src-git packages https://github.com/immortalwrt/packages.git^3f37537ae8f410bd300852330a0e540d71c70a95
+src-git luci https://github.com/fxfall/luci.git^e6f2a815f12b462e6f420111283a2ec304fe63cb
+src-git routing https://github.com/openwrt/routing.git^bfe1c696846e6c5bf69df97d155f639879cf9729
+src-git telephony https://github.com/openwrt/telephony.git^c58ec5a6703966dcccb53d0919698c8aba3a9ef5
+src-git vantage https://github.com/anothaDev/luci-theme-vantage.git^0b75cae3839b00b8fb8b88061e5a995c024d3df1
+# FastNet（易有云团队，主分支已移除，固定在 linkeasefull 分支）
+src-git nas https://github.com/linkease/nas-packages.git^2e59a3d5782e016ddb8f7a85dbddef2251928b66
+src-git nas_luci https://github.com/linkease/nas-packages-luci.git^c79d197cc32dbe300a9919724be9de35b588b731
